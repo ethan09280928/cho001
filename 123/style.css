@@ -1,0 +1,22 @@
+@charset "utf-8";
+.container header {
+    background-color: #CA171A;
+}
+.container header nav {
+    background-color: #0DCD91;
+}
+.container #hero {
+    background-image: url(images/1.jpg);
+}
+.container #about {
+    background-image: -webkit-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(13,134,36,1.00) 49.12%,rgba(255,19,19,1.00) 92.23%,rgba(255,0,0,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(13,134,36,1.00) 49.12%,rgba(255,19,19,1.00) 92.23%,rgba(255,0,0,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(13,134,36,1.00) 49.12%,rgba(255,19,19,1.00) 92.23%,rgba(255,0,0,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(255,255,255,1.00) 0%,rgba(13,134,36,1.00) 49.12%,rgba(255,19,19,1.00) 92.23%,rgba(255,0,0,1.00) 100%);
+}
+.container .banner {
+    background-image: url(images/5.jpg);
+}
+.container #contact {
+    background-image: url(images/3.jpg);
+}
